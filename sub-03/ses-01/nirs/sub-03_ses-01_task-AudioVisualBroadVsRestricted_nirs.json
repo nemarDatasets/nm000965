@@ -1,0 +1,46 @@
+{
+  "TaskName": "AudioVisualBroadVsRestricted",
+  "SamplingFrequency": 3.90625,
+  "NIRSChannelCount": 104,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 23,
+  "RecordingDuration": 1914.62,
+  "RecordingType": "continuous",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        760,
+        850
+      ],
+      "Confidence": "stated",
+      "Source": "release data: /nirs/probe/wavelengths of the 8 SNIRF files and channels.tsv wavelength_nominal (osf.io/u23rb zip)",
+      "Quote": "channels.tsv: 'S1_D1 760 NIRSCWAMPLITUDE S1 D1 760.0', 'S1_D1 850 ... 850.0'"
+    },
+    "sampling_frequency": {
+      "Value": 3.90625,
+      "Confidence": "stated",
+      "Source": "release *_nirs.json SamplingFrequency (all 8 runs) and the SNIRF time vectors",
+      "Quote": "\"SamplingFrequency\": 3.90625"
+    },
+    "channel_kinds": {
+      "Value": "raw CW light intensity (SNIRF dataType 1; BIDS NIRSCWAMPLITUDE), 52 source-detector pairs x 2 wavelengths = 104 channels",
+      "Confidence": "stated",
+      "Source": "release channels.tsv (type NIRSCWAMPLITUDE, units V) and *_nirs.json NIRSChannelCount",
+      "Quote": "\"NIRSChannelCount\": 104, \"NIRSSourceOptodeCount\": 16, \"NIRSDetectorOptodeCount\": 23"
+    },
+    "layout": {
+      "Value": "16 sources, 23 detectors, 52 source-detector pairs; optode positions in the release optodes.tsv / coordsystem.json (CapTrak, RAS, m)",
+      "Confidence": "stated",
+      "Source": "release sub-*/ses-01/nirs/*_optodes.tsv and *_coordsystem.json",
+      "Quote": "\"NIRSCoordinateSystem\": \"CapTrak\" ... \"NIRSCoordinateUnits\": \"m\""
+    }
+  },
+  "Manufacturer": "SNIRF",
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "TriggerChannelCount": 0
+}

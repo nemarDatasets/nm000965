@@ -1,0 +1,32 @@
+{
+  "Name": "fNIRS during auditory-only and visual-only connected speech in normal-hearing adults (Shader et al. 2021)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Maureen J Shader",
+    "Robert Luke",
+    "Nathalie Gouailhardou",
+    "Colette M. McKay"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17605/osf.io/u23rb",
+    "https://osf.io/u23rb",
+    "https://doi.org/10.1016/j.heares.2021.108256"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "b3e5c9f975",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17605/osf.io/u23rb",
+      "URL": "https://osf.io/u23rb"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.heares.2021.108256)."
+}
