@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Maureen J Shader": {
+      "orcid": "0000-0002-4284-2738"
+    },
+    "Robert Luke": {
+      "orcid": "0000-0002-4930-8351"
+    },
+    "Nathalie Gouailhardou": {},
+    "Colette M. McKay": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/u23rb",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.heares.2021.108256",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000965",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000965",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS during auditory-only and visual-only connected speech in normal-hearing adults (Shader et al. 2021)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "51.25 MB (9 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who were presented with connected speech in auditory-only and visual-only conditions, alongside control blocks. The data were collected to compare broad versus restricted regions of interest for measuring cortical activation to speech. This copy is a BIDS-NIRS (SNIRF) conversion of the public release, containing continuous-wave recordings at 760 and 850 nm.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of 3.90625 Hz, using 16 sources and 23 detectors (52 source-detector pairs). Participants were presented with connected speech segmented into 12.5-s blocks, in auditory-only (Audio), visual-only (Video) or Control conditions, with 18 Audio, 18 Video and 10 Control blocks per subject.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "auditory cortex"
+    },
+    {
+      "term": "visual speech"
+    },
+    {
+      "term": "regions of interest"
+    },
+    {
+      "term": "normal hearing"
+    }
+  ],
+  "source_hash": "d99d88574de95b518dad8156bab20995f5ddc2d3f55fa4f8b7628f6383732278"
+}
