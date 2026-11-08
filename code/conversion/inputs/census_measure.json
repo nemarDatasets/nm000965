@@ -1,0 +1,378 @@
+{
+ "cid": "osf:u23rb",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/u23rb",
+ "time": "2026-11-04T13:52:53Z",
+ "recordings": [
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 7977,
+   "n_series": 104,
+   "fs": 3.9062,
+   "fp": "ef27cf5624cd797c",
+   "duration_s": 2042.1381393681838,
+   "n_pairs": 52,
+   "n_sources": 16,
+   "n_detectors": 23,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1.0",
+    "15.0",
+    "2.0",
+    "3.0"
+   ],
+   "n_events": 48,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-01/ses-01/nirs/sub-01_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "size": 6991456
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 7541,
+   "n_series": 104,
+   "fs": 3.9062,
+   "fp": "f94bced5a984a7ef",
+   "duration_s": 1930.5207106650964,
+   "n_pairs": 52,
+   "n_sources": 16,
+   "n_detectors": 23,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1.0",
+    "15.0",
+    "2.0",
+    "3.0"
+   ],
+   "n_events": 48,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-02/ses-01/nirs/sub-02_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "size": 6625216
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 7479,
+   "n_series": 104,
+   "fs": 3.9062,
+   "fp": "6584583144ab1c12",
+   "duration_s": 1914.648507500896,
+   "n_pairs": 52,
+   "n_sources": 16,
+   "n_detectors": 23,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1.0",
+    "15.0",
+    "2.0",
+    "3.0"
+   ],
+   "n_events": 48,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-03/ses-01/nirs/sub-03_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "size": 6573136
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 7341,
+   "n_series": 104,
+   "fs": 3.9062,
+   "fp": "1c473e30fbfe591f",
+   "duration_s": 1879.3200552967078,
+   "n_pairs": 52,
+   "n_sources": 16,
+   "n_detectors": 23,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1.0",
+    "15.0",
+    "2.0",
+    "3.0"
+   ],
+   "n_events": 48,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-04/ses-01/nirs/sub-04_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "size": 6457216
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 7706,
+   "n_series": 104,
+   "fs": 3.9062,
+   "fp": "0d5161204ab2e773",
+   "duration_s": 1972.7612513440172,
+   "n_pairs": 52,
+   "n_sources": 16,
+   "n_detectors": 23,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1.0",
+    "15.0",
+    "2.0",
+    "3.0"
+   ],
+   "n_events": 48,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-05/ses-01/nirs/sub-05_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "size": 6763816
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 8076,
+   "n_series": 104,
+   "fs": 3.9062,
+   "fp": "acaab4571f5ea0de",
+   "duration_s": 2067.4824637755364,
+   "n_pairs": 52,
+   "n_sources": 16,
+   "n_detectors": 23,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1.0",
+    "15.0",
+    "2.0",
+    "3.0"
+   ],
+   "n_events": 48,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-06/ses-01/nirs/sub-06_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "size": 7074616
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 7560,
+   "n_series": 104,
+   "fs": 3.9062,
+   "fp": "3080809b0a8e883d",
+   "duration_s": 1935.3847729250933,
+   "n_pairs": 52,
+   "n_sources": 16,
+   "n_detectors": 23,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1.0",
+    "15.0",
+    "2.0",
+    "3.0"
+   ],
+   "n_events": 48,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-07/ses-01/nirs/sub-07_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "size": 6641176
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 8268,
+   "n_series": 104,
+   "fs": 3.9062,
+   "fp": "40ff0400c0e64a0b",
+   "duration_s": 2116.6350929291893,
+   "n_pairs": 52,
+   "n_sources": 16,
+   "n_detectors": 23,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1.0",
+    "15.0",
+    "2.0",
+    "3.0"
+   ],
+   "n_events": 48,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-08/ses-01/nirs/sub-08_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "size": 7235896
+  }
+ ],
+ "sidecars": [
+  {
+   "SamplingFrequency": 3.90625,
+   "RecordingDuration": 2041.856,
+   "NIRSChannelCount": 104,
+   "NIRSSourceOptodeCount": 16,
+   "NIRSDetectorOptodeCount": 23,
+   "Manufacturer": "SNIRF",
+   "TaskName": "AudioVisualBroadVsRestricted",
+   "PowerLineFrequency": 50,
+   "EEGChannelCount": 0,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-01/ses-01/nirs/sub-01_ses-01_task-AudioVisualBroadVsRestricted_nirs.json"
+  },
+  {
+   "SamplingFrequency": 3.90625,
+   "RecordingDuration": 1930.24,
+   "NIRSChannelCount": 104,
+   "NIRSSourceOptodeCount": 16,
+   "NIRSDetectorOptodeCount": 23,
+   "Manufacturer": "SNIRF",
+   "TaskName": "AudioVisualBroadVsRestricted",
+   "PowerLineFrequency": 50,
+   "EEGChannelCount": 0,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-02/ses-01/nirs/sub-02_ses-01_task-AudioVisualBroadVsRestricted_nirs.json"
+  },
+  {
+   "SamplingFrequency": 3.90625,
+   "RecordingDuration": 1914.368,
+   "NIRSChannelCount": 104,
+   "NIRSSourceOptodeCount": 16,
+   "NIRSDetectorOptodeCount": 23,
+   "Manufacturer": "SNIRF",
+   "TaskName": "AudioVisualBroadVsRestricted",
+   "PowerLineFrequency": 50,
+   "EEGChannelCount": 0,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-03/ses-01/nirs/sub-03_ses-01_task-AudioVisualBroadVsRestricted_nirs.json"
+  },
+  {
+   "SamplingFrequency": 3.90625,
+   "RecordingDuration": 1879.04,
+   "NIRSChannelCount": 104,
+   "NIRSSourceOptodeCount": 16,
+   "NIRSDetectorOptodeCount": 23,
+   "Manufacturer": "SNIRF",
+   "TaskName": "AudioVisualBroadVsRestricted",
+   "PowerLineFrequency": 50,
+   "EEGChannelCount": 0,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-04/ses-01/nirs/sub-04_ses-01_task-AudioVisualBroadVsRestricted_nirs.json"
+  },
+  {
+   "SamplingFrequency": 3.90625,
+   "RecordingDuration": 1972.48,
+   "NIRSChannelCount": 104,
+   "NIRSSourceOptodeCount": 16,
+   "NIRSDetectorOptodeCount": 23,
+   "Manufacturer": "SNIRF",
+   "TaskName": "AudioVisualBroadVsRestricted",
+   "PowerLineFrequency": 50,
+   "EEGChannelCount": 0,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-05/ses-01/nirs/sub-05_ses-01_task-AudioVisualBroadVsRestricted_nirs.json"
+  },
+  {
+   "SamplingFrequency": 3.90625,
+   "RecordingDuration": 2067.2,
+   "NIRSChannelCount": 104,
+   "NIRSSourceOptodeCount": 16,
+   "NIRSDetectorOptodeCount": 23,
+   "Manufacturer": "SNIRF",
+   "TaskName": "AudioVisualBroadVsRestricted",
+   "PowerLineFrequency": 50,
+   "EEGChannelCount": 0,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-06/ses-01/nirs/sub-06_ses-01_task-AudioVisualBroadVsRestricted_nirs.json"
+  },
+  {
+   "SamplingFrequency": 3.90625,
+   "RecordingDuration": 1935.104,
+   "NIRSChannelCount": 104,
+   "NIRSSourceOptodeCount": 16,
+   "NIRSDetectorOptodeCount": 23,
+   "Manufacturer": "SNIRF",
+   "TaskName": "AudioVisualBroadVsRestricted",
+   "PowerLineFrequency": 50,
+   "EEGChannelCount": 0,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-07/ses-01/nirs/sub-07_ses-01_task-AudioVisualBroadVsRestricted_nirs.json"
+  },
+  {
+   "SamplingFrequency": 3.90625,
+   "RecordingDuration": 2116.352,
+   "NIRSChannelCount": 104,
+   "NIRSSourceOptodeCount": 16,
+   "NIRSDetectorOptodeCount": 23,
+   "Manufacturer": "SNIRF",
+   "TaskName": "AudioVisualBroadVsRestricted",
+   "PowerLineFrequency": 50,
+   "EEGChannelCount": 0,
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-08/ses-01/nirs/sub-08_ses-01_task-AudioVisualBroadVsRestricted_nirs.json"
+  }
+ ],
+ "participants": [
+  {
+   "n": 8,
+   "ages": [
+    27.0,
+    31.0,
+    34.0,
+    32.0,
+    29.0,
+    31.0,
+    30.0,
+    24.0
+   ],
+   "groups": {},
+   "path": "2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/participants.tsv"
+  }
+ ],
+ "channels_tsv": [],
+ "events_types": {
+  "Audio": 144,
+  "Video": 144,
+  "Control": 80
+ },
+ "errors": [],
+ "exts": {
+  "tsv": 33,
+  "json": 19,
+  "snirf": 8,
+  "ds_store": 3,
+  "": 1
+ },
+ "n_files": 1,
+ "bytes": 47011781,
+ "n_entries": 64,
+ "bids_dirs": [
+  "nirs"
+ ],
+ "kind_counts": {
+  "readme": 2,
+  "participants": 1,
+  "generic": 24,
+  "events": 8,
+  "nirs_json": 8,
+  "snirf": 8
+ },
+ "state": "measured",
+ "seconds": 1.2,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

@@ -1,0 +1,9 @@
+file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
+sub-01/ses-01/nirs/sub-01_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf	01	104	4d959c1e9e80	0.954234	0.0886742	0.0	0.0	0.0	-1.97408	0.03	-0.16	-0.47
+sub-02/ses-01/nirs/sub-02_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf	02	104	4d959c1e9e80	0.94664	0.0760989	0.0	0.0	0.0	-1.81571	-0.12	-0.4	0.58
+sub-03/ses-01/nirs/sub-03_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf	03	104	4d959c1e9e80	0.977058	0.153351	0.0	0.0	0.0	-1.90132	0.49	1.08	0.01
+sub-04/ses-01/nirs/sub-04_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf	04	104	4d959c1e9e80	0.831629	0.197196	0.0	0.0	0.0	-2.01195	-2.42	1.92	-0.73
+sub-05/ses-01/nirs/sub-05_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf	05	104	4d959c1e9e80	0.927449	0.159197	0.0	0.0	0.0	-2.18308	-0.51	1.19	-1.87
+sub-06/ses-01/nirs/sub-06_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf	06	104	4d959c1e9e80	0.951322	0.0469134	0.0	0.0	0.0	-1.65246	-0.03	-0.95	1.67
+sub-07/ses-01/nirs/sub-07_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf	07	104	4d959c1e9e80	0.985788	0.0787999	0.0	0.0	0.0	-1.90473	0.66	-0.34	-0.01
+sub-08/ses-01/nirs/sub-08_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf	08	104	4d959c1e9e80	0.957699	0.104887	0.0	0.0	0.0	-1.11194	0.1	0.16	5.27

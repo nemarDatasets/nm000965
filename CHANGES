@@ -1,0 +1,8 @@
+1.0.1
+  - sourcedata/ added: the original release files exactly as downloaded (1 files, 47,011,781 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - code/ added: converter snapshot b3e5c9f975, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
+  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+
+1.0.0
+  - Initial private NEMAR copy.

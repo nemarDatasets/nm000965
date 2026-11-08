@@ -1,0 +1,18 @@
+{
+ "id": "osf_u23rb",
+ "cid": "osf:u23rb",
+ "decision": "convert",
+ "reason": "fix1108 (Bruno 2026-11-08 15:20 UTC, coordinator item 16): canonical source of Shader et al. 2021; the re-host osf:aw9g3 is blocked (review osf_aw9g3 P1-3), so u23rb was never deposited",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "unknown",
+ "participants": "unknown",
+ "format": "snirf",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.05",
+ "n_files": "1",
+ "bids_compliant": "partial",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/u23rb",
+ "title": "fNIRS Audio &amp; Visual Speech. Broad vs Restricted Regions of Interest"
+}

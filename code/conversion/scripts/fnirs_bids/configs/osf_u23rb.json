@@ -1,0 +1,29 @@
+{
+ "formats": [
+  "snirf"
+ ],
+ "include_regex": "^2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions\\.zip!2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/sub-\\d+/ses-01/nirs/sub-\\d+_ses-01_task-AudioVisualBroadVsRestricted_nirs\\.snirf$",
+ "subjects_expected": 8,
+ "subjects_evidence": "8 BIDS subjects sub-01..sub-08 in the release zip (one ses-01 run each) with their own participants.tsv; paper abstract (Shader et al. 2021, Hearing Research 406:108256, PMID 34051607): 'Group-level results for eight normal-hearing adult participants'.",
+ "paper_doi": "10.1016/j.heares.2021.108256",
+ "authors": [
+  "Maureen J Shader",
+  "Robert Luke",
+  "Nathalie Gouailhardou",
+  "Colette M. McKay"
+ ],
+ "name": "fNIRS during auditory-only and visual-only connected speech in normal-hearing adults (Shader et al. 2021)",
+ "participants_note": [
+  "sub-01..sub-08 = the BIDS subjects of the release; age, sex and hand are copied from the release participants.tsv.",
+  "Paper abstract: \"Group-level results for eight normal-hearing adult participants\" (Shader et al. 2021, doi:10.1016/j.heares.2021.108256)."
+ ],
+ "events_note": "events.tsv is the release's own BIDS events.tsv (copied as is): 12.5-s blocks, per subject 18 Audio (value 1), 18 Video (value 3) and 10 Control (value 2) blocks. Paper abstract: 'a connected speech signal segmented into 12.5-sec blocks ... presented in either an auditory-only or visual-only condition'. The SNIRF stim groups (codes 1, 2, 3 and 15) stay in the SNIRF files as released; code 15 (2 events per file) is not in events.tsv.",
+ "not_converted_note": "Not copied from the release: the per-run scans.tsv (acquisition times), code/convert-to-bids.json, the source README (citation text) and the __MACOSX/.DS_Store entries. The release is an MNE-BIDS conversion by its authors; the same files are re-hosted in OSF project aw9g3 (fnirs_aec), which this copy does not use.",
+ "known_issues": [
+  "The release's code/convert-to-bids.json maps event codes as 1 = Audio, 2 = Video, 3 = Control, but every events.tsv of the release labels value 3 as Video and value 2 as Control (18 Video and 10 Control blocks per subject, 18 Audio). This copy keeps the events.tsv labels as released; the release does not say which mapping is right"
+ ],
+ "known_gaps": [
+  "The release dataset_description.json is not valid JSON (trailing comma in Authors); the authors listed here are the four names it gives, which match the paper",
+  "The device model is not stated in the release (nirs.json Manufacturer reads 'SNIRF') and the paper abstract does not name it"
+ ]
+}

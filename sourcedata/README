@@ -1,0 +1,23 @@
+# sourcedata of this private NEMAR copy
+
+## osf_u23rb/: the original release, exactly as downloaded
+
+- Source: osf osf:u23rb, DOI https://doi.org/10.17605/osf.io/u23rb, URL https://osf.io/u23rb
+- Title (repository metadata): fNIRS Audio &amp; Visual Speech. Broad vs Restricted Regions of Interest
+- Retrieved: 2026-11-03T22:46:51Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
+- Files: 1 of 1 original files (47,011,781 of 47,011,781 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Checksums: osf_u23rb/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 1}.
+- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 3 files) are not part of the release and are not included.
+
+## Privacy screen of the original files
+
+Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
+- Left out: 0 files (0 bytes); reasons (files): none. List: osf_u23rb/EXCLUDED.tsv.
+- Dates and times: 1 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
+- The BIDS validator does not read sourcedata/.
+
+## Paper
+
+- Not included as PDF (no_oa_pdf_location: no open-access PDF found). Citation: The use of broad vs restricted regions of interest in functional near-infrared spectroscopy for measuring cortical activation to auditory-only and visual-only speech, Hearing Research 2021, https://doi.org/10.1016/j.heares.2021.108256.
+

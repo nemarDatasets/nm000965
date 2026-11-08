@@ -1,0 +1,219 @@
+{
+ "id": "osf_u23rb",
+ "n_files": 8,
+ "checked": 8,
+ "files": [
+  {
+   "file": "sub-01/ses-01/nirs/sub-01_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.9062500000000004,
+   "n_times": 7977,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 46,
+   "annotations": 46,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2316784
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/ses-01/nirs/sub-02_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7541,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 46,
+   "annotations": 46,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.35629164999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-01/nirs/sub-03_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7479,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 46,
+   "annotations": 46,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3563264
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/ses-01/nirs/sub-04_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7341,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 46,
+   "annotations": 46,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3294657
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/ses-01/nirs/sub-05_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7706,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 46,
+   "annotations": 46,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.27566255
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/ses-01/nirs/sub-06_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.906250000000001,
+   "n_times": 8076,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 46,
+   "annotations": 46,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.26689620000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/ses-01/nirs/sub-07_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7560,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 46,
+   "annotations": 46,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.36926055
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/ses-01/nirs/sub-08_ses-01_task-AudioVisualBroadVsRestricted_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.9062500000000004,
+   "n_times": 8268,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 46,
+   "annotations": 46,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3324171
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 832
+ },
+ "sfreqs": [
+  3.90625,
+  3.9062500000000004,
+  3.906250000000001
+ ],
+ "annotations_total": 368,
+ "verdict": "LOAD_OK",
+ "seconds": 6.9
+}
