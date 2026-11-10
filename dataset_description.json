@@ -28,5 +28,9 @@
       "URL": "https://osf.io/u23rb"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.heares.2021.108256)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.heares.2021.108256).",
+  "Funding": [
+    "Australian Research Council",
+    "National Health and Medical Research Council"
+  ]
 }

@@ -1,3 +1,7 @@
+1.0.2
+  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
+  - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1016/j.heares.2021.108256).
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (1 files, 47,011,781 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot b3e5c9f975, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
