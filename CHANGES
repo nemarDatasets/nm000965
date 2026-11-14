@@ -1,3 +1,6 @@
+1.0.5
+  - EthicsApprovals added: approving committee and approval number as printed in the associated paper (doi:10.1016/j.heares.2021.108256)
+
 1.0.4
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
   - Citation line with the publication year added to README (for the EEGDash year field)
