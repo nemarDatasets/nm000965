@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during auditory-only and visual-only connected speech in normal-hearing adults (Shader et al. 2021)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who were presented with connected speech in auditory-only and visual-only conditions, along with control blocks. The recordings were collected to compare broad versus restricted regions of interest for measuring cortical activation to speech. Data are provided in BIDS-NIRS format as SNIRF files with 760 and 850 nm continuous-wave measurements.",
-  "methods_description": "Continuous-wave fNIRS at 760 and 850 nm, sampled at 3.90625 Hz, with 16 sources, 23 detectors and 52 source-detector pairs. Connected speech was segmented into 12.5-s blocks and presented in auditory-only (18 blocks), visual-only (18 blocks) or control (10 blocks) conditions per subject.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who viewed or listened to connected speech presented in 12.5-second blocks in auditory-only, visual-only, and control conditions. The dataset supports comparison of broad versus restricted regions of interest for measuring cortical activation to speech. Data are provided in BIDS-NIRS format as SNIRF files with continuous-wave amplitude recordings at 760 and 850 nm.",
+  "methods_description": "Continuous-wave fNIRS recorded at 760 and 850 nm with a sampling rate of 3.90625 Hz, using 16 sources and 23 detectors forming 52 source-detector pairs. Each participant completed blocks of auditory-only speech (18), visual-only speech (18), and control (10), each 12.5 s long. Optode positions are given in the CapTrak coordinate system.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,7 +21,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "speech perception"
@@ -33,7 +35,10 @@
       "term": "visual speech"
     },
     {
-      "term": "regions of interest"
+      "term": "region of interest"
+    },
+    {
+      "term": "normal hearing"
     }
   ],
   "related_identifiers": [
@@ -85,5 +90,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "da0dc675ce284989214e998269e0a1e7a18de2a7deb626ef5e7d097f6b35d803"
+  "source_hash": "ce3ceb6c54b5784e520a13062ef539a51e1ced15d8e7e11ccce148e85ebbb7bf"
 }
