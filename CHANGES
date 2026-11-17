@@ -1,3 +1,6 @@
+1.0.6
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.5
   - EthicsApprovals added: approving committee and approval number as printed in the associated paper (doi:10.1016/j.heares.2021.108256)
 
