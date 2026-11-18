@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during auditory-only and visual-only connected speech in normal-hearing adults (Shader et al. 2021)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who viewed or listened to connected speech presented in 12.5-second blocks, in either an auditory-only or a visual-only condition, with control blocks. The dataset supports comparison of broad versus restricted regions of interest for measuring cortical activation to auditory-only and visual-only speech. It is provided in BIDS-NIRS format with SNIRF files recorded at 760 and 850 nm.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 16 sources and 23 detectors (52 source-detector pairs) at a 3.90625 Hz sampling rate. Each participant completed blocks of 12.5 s of auditory-only speech (18 blocks), visual-only speech (18 blocks) and control (10 blocks). Optode positions are given in a CapTrak coordinate system.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who were presented with connected speech in auditory-only and visual-only conditions, using 12.5-second blocks plus control blocks. The data were collected to compare broad and restricted regions of interest for measuring cortical activation to speech. This copy is a BIDS-NIRS conversion (SNIRF format) of the public OSF release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of 3.90625 Hz, using 16 sources and 23 detectors that formed 52 source-detector pairs. Each participant completed 18 Audio, 18 Video and 10 Control blocks of 12.5 s each. Optode positions are given in the CapTrak coordinate system.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,9 +19,6 @@
   "keywords": [
     {
       "term": "fNIRS"
-    },
-    {
-      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "speech perception"
@@ -88,5 +85,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "f9683621b8baf0763aef9ca00cf9cb7dd5af30fe8b47851a4d2f9a5a45df7c75"
+  "source_hash": "ffbbc3bb32f89ab89868eeba1c8832ebbaa127c7648b3a040aa7b865553eba4d"
 }
