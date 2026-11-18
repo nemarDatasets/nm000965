@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during auditory-only and visual-only connected speech in normal-hearing adults (Shader et al. 2021)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who viewed or listened to connected speech segmented into 12.5-second blocks. Blocks were presented in an auditory-only, visual-only, or control condition. The dataset supports comparison of broad versus restricted regions of interest for measuring cortical activation to speech. Data are provided in BIDS-NIRS format (SNIRF).",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of 3.90625 Hz, using 16 sources, 23 detectors and 52 source-detector pairs. Each participant completed 18 audio, 18 video and 10 control blocks of 12.5 s. Optode positions are given in the CapTrak coordinate system.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who viewed or listened to connected speech presented in 12.5-second blocks, in either an auditory-only or a visual-only condition, with control blocks. The dataset supports comparison of broad versus restricted regions of interest for measuring cortical activation to auditory-only and visual-only speech. It is provided in BIDS-NIRS format with SNIRF files recorded at 760 and 850 nm.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 16 sources and 23 detectors (52 source-detector pairs) at a 3.90625 Hz sampling rate. Each participant completed blocks of 12.5 s of auditory-only speech (18 blocks), visual-only speech (18 blocks) and control (10 blocks). Optode positions are given in a CapTrak coordinate system.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,6 +21,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
       "term": "speech perception"
     },
     {
@@ -30,7 +33,7 @@
       "term": "visual speech"
     },
     {
-      "term": "region of interest"
+      "term": "regions of interest"
     },
     {
       "term": "normal hearing"
@@ -85,5 +88,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "ee5726172b65a0d3aba2f20cb39acea094b080ee51765d389b1b8f6a01fa59cc"
+  "source_hash": "f9683621b8baf0763aef9ca00cf9cb7dd5af30fe8b47851a4d2f9a5a45df7c75"
 }
