@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during auditory-only and visual-only connected speech in normal-hearing adults (Shader et al. 2021)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who viewed or listened to connected speech presented in 12.5-second blocks in auditory-only, visual-only, and control conditions. The dataset supports comparison of broad versus restricted regions of interest for measuring cortical activation to speech. Data are provided in BIDS-NIRS format as SNIRF files with continuous-wave amplitude recordings at 760 and 850 nm.",
-  "methods_description": "Continuous-wave fNIRS recorded at 760 and 850 nm with a sampling rate of 3.90625 Hz, using 16 sources and 23 detectors forming 52 source-detector pairs. Each participant completed blocks of auditory-only speech (18), visual-only speech (18), and control (10), each 12.5 s long. Optode positions are given in the CapTrak coordinate system.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who viewed or listened to connected speech segmented into 12.5-second blocks. Blocks were presented in an auditory-only, visual-only, or control condition. The dataset supports comparison of broad versus restricted regions of interest for measuring cortical activation to speech. Data are provided in BIDS-NIRS format (SNIRF).",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of 3.90625 Hz, using 16 sources, 23 detectors and 52 source-detector pairs. Each participant completed 18 audio, 18 video and 10 control blocks of 12.5 s. Optode positions are given in the CapTrak coordinate system.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,11 +19,6 @@
   "keywords": [
     {
       "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "speech perception"
@@ -90,5 +85,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "ce3ceb6c54b5784e520a13062ef539a51e1ced15d8e7e11ccce148e85ebbb7bf"
+  "source_hash": "ee5726172b65a0d3aba2f20cb39acea094b080ee51765d389b1b8f6a01fa59cc"
 }
