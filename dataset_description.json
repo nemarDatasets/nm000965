@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS during auditory-only and visual-only connected speech in normal-hearing adults (Shader et al. 2021)",
+  "Name": "fNIRS Audio & Visual Speech. Broad vs Restricted Regions of Interest",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
