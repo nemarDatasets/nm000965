@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during auditory-only and visual-only connected speech in normal-hearing adults (Shader et al. 2021)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who were presented with connected speech in auditory-only and visual-only conditions, using 12.5-second blocks plus control blocks. The data were collected to compare broad and restricted regions of interest for measuring cortical activation to speech. This copy is a BIDS-NIRS conversion (SNIRF format) of the public OSF release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of 3.90625 Hz, using 16 sources and 23 detectors that formed 52 source-detector pairs. Each participant completed 18 Audio, 18 Video and 10 Control blocks of 12.5 s each. Optode positions are given in the CapTrak coordinate system.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who were presented with connected speech in auditory-only and visual-only conditions, in 12.5-second blocks, along with control blocks. The data were collected to compare broad and restricted regions of interest for measuring cortical activation to speech. This copy is a BIDS-NIRS (SNIRF) conversion of the public OSF release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of 3.90625 Hz, using 16 sources, 23 detectors and 52 source-detector pairs. Each participant completed 12.5-s blocks of Audio, Video and Control conditions (18 Audio, 18 Video, 10 Control). Optode positions are given in a CapTrak coordinate system.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,6 +21,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
       "term": "speech perception"
     },
     {
@@ -30,7 +33,7 @@
       "term": "visual speech"
     },
     {
-      "term": "regions of interest"
+      "term": "region of interest"
     },
     {
       "term": "normal hearing"
@@ -72,7 +75,7 @@
     "nirs"
   ],
   "sizes": [
-    "96.08 MB (10 files)"
+    "141 MB (11 files)"
   ],
   "formats": [
     ".json",
