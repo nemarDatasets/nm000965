@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS Audio & Visual Speech. Broad vs Restricted Regions of Interest",
+  "Name": "fNIRS Audio &amp; Visual Speech. Broad vs Restricted Regions of Interest",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -24,7 +24,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17605/osf.io/u23rb",
+      "DOI": "10.17605/osf.io/u23rb",
       "URL": "https://osf.io/u23rb"
     }
   ],
@@ -36,5 +36,5 @@
   "EthicsApprovals": [
     "Royal Victorian Eye and Ear Hospital human ethics committee"
   ],
-  "Version": "1.0.9"
+  "Version": "1.0.10"
 }

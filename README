@@ -1,4 +1,4 @@
-# fNIRS during auditory-only and visual-only connected speech in normal-hearing adults (Shader et al. 2021)
+# fNIRS Audio &amp; Visual Speech. Broad vs Restricted Regions of Interest
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
@@ -7,6 +7,11 @@ Associated paper: Shader et al. (2021). The use of broad vs restricted regions o
 ## Original description (repository metadata, shortened)
 
 Data in BIDS format from Shader, Maureen J., Robert Luke, Nathalie Gouailhardou, and Colette M. McKay. "The use of broad vs restricted regions of interest in functional near-infrared spectroscopy for measuring cortical activation to auditory-only and visual-only speech." Hearing Research 406 [...]
+
+
+## Citation and contact
+
+Maureen J Shader, Robert Luke, Nathalie Gouailhardou, Colette M. McKay. "fNIRS Audio &amp; Visual Speech. Broad vs Restricted Regions of Interest". https://osf.io/u23rb. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -17,6 +22,17 @@ Data in BIDS format from Shader, Maureen J., Robert Luke, Nathalie Gouailhardou,
 - Publication year: 2021
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1016/j.heares.2021.108256 (The use of broad vs restricted regions of interest in functional near-infrared spectroscopy for measuring cortical activation to auditory-only and visual-only speech) [dataset config (reviewed)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Royal Victorian Eye and Ear Hospital human ethics committee.
+
+
+## At a glance
+
+- 8 participant(s); 8 SNIRF recording(s); task(s): AudioVisualBroadVsRestricted; device (sidecar): SNIRF; sampling 3.90625 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
