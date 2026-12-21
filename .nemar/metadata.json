@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Audio &amp; Visual Speech. Broad vs Restricted Regions of Interest",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who were presented with connected speech in auditory-only and visual-only conditions, plus a control condition, in 12.5-second blocks. The dataset supports comparison of broad versus restricted regions of interest for measuring cortical activation to speech. It is a BIDS-NIRS (SNIRF) conversion of the public OSF release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 16 sources and 23 detectors (52 source-detector pairs, 104 channels) at wavelengths of 760 and 850 nm and a sampling rate of 3.90625 Hz. Each participant completed one session of 12.5-s blocks: 18 Audio, 18 Video and 10 Control. Optode positions are given in a CapTrak coordinate system.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who were presented with connected speech in 12.5-second blocks, either auditory-only or visual-only, alongside control blocks. It was collected to compare broad and restricted regions of interest for measuring cortical activation to auditory and visual speech. Data are provided in BIDS-NIRS format as SNIRF files with 104 channels (760 and 850 nm).",
+  "methods_description": "Continuous-wave fNIRS was recorded at 3.90625 Hz with 16 sources and 23 detectors (52 source-detector pairs, 760 and 850 nm). Each participant completed one session of 12.5-second blocks: 18 Audio, 18 Video and 10 Control. Optode positions use the CapTrak coordinate system.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,10 +21,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Near-infrared spectroscopy"
     },
     {
       "term": "speech perception"
@@ -36,7 +33,7 @@
       "term": "visual speech"
     },
     {
-      "term": "regions of interest"
+      "term": "region of interest"
     }
   ],
   "related_identifiers": [
@@ -87,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1337b06c1db924815c5854f4a3008a1b7841a730af9ba002e223590ae92c22da"
+  "source_hash": "dbb46f5927b96ae1f506696225a497c4d40a6b95bf1c293193b0caaec1137735"
 }
