@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Audio &amp; Visual Speech. Broad vs Restricted Regions of Interest",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who were presented with connected speech in auditory-only and visual-only conditions, in 12.5-second blocks, plus a control condition. It was collected to compare broad and restricted regions of interest for measuring cortical activation to speech. Data are provided in BIDS-NIRS format as SNIRF files with 104 channels (760 and 850 nm), converted from the public OSF release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 3.90625 Hz with 16 sources and 23 detectors (52 source-detector pairs, wavelengths 760 and 850 nm). Each participant completed one session of 12.5-s blocks: 18 Audio, 18 Video and 10 Control. Optode positions are given in the CapTrak coordinate system.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who were presented with connected speech in auditory-only and visual-only conditions, plus a control condition, in 12.5-second blocks. The dataset supports comparison of broad versus restricted regions of interest for measuring cortical activation to speech. It is a BIDS-NIRS (SNIRF) conversion of the public OSF release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 16 sources and 23 detectors (52 source-detector pairs, 104 channels) at wavelengths of 760 and 850 nm and a sampling rate of 3.90625 Hz. Each participant completed one session of 12.5-s blocks: 18 Audio, 18 Video and 10 Control. Optode positions are given in a CapTrak coordinate system.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,18 +27,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Speech Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
-    },
-    {
-      "term": "audiovisual speech"
-    },
-    {
-      "term": "regions of interest"
+      "term": "speech perception"
     },
     {
       "term": "auditory cortex"
+    },
+    {
+      "term": "visual speech"
+    },
+    {
+      "term": "regions of interest"
     }
   ],
   "related_identifiers": [
@@ -89,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "27ed47404f5bafa448a6bfe38c8636df4ed64cb17bf398f257cbc403048e8fe4"
+  "source_hash": "1337b06c1db924815c5854f4a3008a1b7841a730af9ba002e223590ae92c22da"
 }
