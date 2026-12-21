@@ -528,9 +528,9 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     ft = files_tree or tree              # BIDS files of the current main (another lane's corrected tree when given)
     cd = conv_dir or f'{W}/conv'
     ctokens = set(tokens) | (set(read_tokens(os.path.dirname(cd))) if conv_dir else set())   # our own texts
-    # source participant codes that the conversion replaced by another label (subject_map.tsv) never appear outside
+    # source participant codes that the conversion replaced by another label (participant_labels.tsv) never appear outside
     # sourcedata/ (Bruno rule 4, 5 Nov: the mapping only in sourcedata context)
-    for smp in {f'{cd}/subject_map.tsv', f'{W}/conv/subject_map.tsv'}:
+    for smp in {f'{cd}/participant_labels.tsv', f'{W}/conv/participant_labels.tsv'}:
         try:
             for r in csv.DictReader(open(smp, encoding='utf-8'), delimiter='\t'):
                 sc, lb = (r.get('source_code') or '').strip(), (r.get('bids_label') or '').strip()
@@ -697,7 +697,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     snap = f'{R6}/code/{conv_commit}/scripts'
     code_files = []
     if os.path.isdir(snap):
-        for sub in ('fnirs_bids', 'fnirs500'):
+        for sub in ('fnirs_bids', 'fnirs_catalog'):
             for p in sorted(glob.glob(os.path.join(snap, sub, '*.py'))):
                 code_files.append((f'code/conversion/scripts/{sub}/{os.path.basename(p)}', p))
         cfgp = os.path.join(snap, 'fnirs_bids', 'configs', f'{pid}.json')
@@ -718,8 +718,8 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     for b in ('gate_report.json', 'conversion_report.json', 'validator.json'):
         if os.path.exists(f'{cd}/{b}'):
             code_files.append((f'code/review/conv_{b}', f'{cd}/{b}'))
-    if os.path.exists(f'{cd}/subject_map.tsv'):   # source code -> BIDS label: sourcedata context only
-        wfile(files_dir, 'sourcedata/subject_map.tsv', open(f'{cd}/subject_map.tsv', encoding='utf-8').read())
+    if os.path.exists(f'{cd}/participant_labels.tsv'):   # source code -> BIDS label: sourcedata context only
+        wfile(files_dir, 'sourcedata/participant_labels.tsv', open(f'{cd}/participant_labels.tsv', encoding='utf-8').read())
     for b in ('REVIEW_PASS', 'GATE', 'VERIFY_OK'):
         if os.path.exists(f'{W}/{b}'):
             code_files.append((f'code/review/{b}.txt', f'{W}/{b}'))
@@ -845,12 +845,12 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
         entry.append('  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.')
         if rep.get('name_changed'):
             entry.append(f'  - Name changed to "{rep["name_changed"][1]}" (was "{rep["name_changed"][0]}").')
-        if show(tree, base, 'code/review/conv_subject_map.tsv') is not None and os.path.exists(f'{cd}/subject_map.tsv'):
-            entry.append('  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).')
+        if show(tree, base, 'code/review/conv_participant_labels.tsv') is not None and os.path.exists(f'{cd}/participant_labels.tsv'):
+            entry.append('  - code/review/conv_participant_labels.tsv moved to sourcedata/participant_labels.tsv (participant-code mapping only in sourcedata).')
         if files_tree:
             entry.append('  - code/review/ and code/qc/ rebuilt from the corrected tree; review/load-check files of the earlier tree that '
                          'named release participant codes removed from code/ (the source-code to label mapping is kept only in '
-                         'sourcedata/subject_map.tsv).')
+                         'sourcedata/participant_labels.tsv).')
         if not rep.get('amend_readded') and not rep.get('amend_removed'):
             entry[1] = f'  - sourcedata/{srcname}/ unchanged ({rep["sourcedata_files"]} files).'
     if changes:

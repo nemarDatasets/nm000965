@@ -209,12 +209,12 @@ def channels_units(header, rows, cfg):
 
 
 def sidecar(cfg):
-    """FactsProvenance block for *_nirs.json (only facts used for this dataset)."""
+    """MetadataProvenance block for *_nirs.json (only facts used for this dataset)."""
     f = get(cfg)
     if not f:
         return {}
     f = {k: _clean_fact(v) for k, v in f.items()}
-    return {'FactsProvenance': {k: {'Value': v['value'], 'Confidence': v['confidence'], 'Source': v['source'],
+    return {'MetadataProvenance': {k: {'Value': v['value'], 'Confidence': v['confidence'], 'Source': v['source'],
                                     **({'Quote': v['quote']} if v.get('quote') else {}),
                                     **({'Note': v['note']} if v.get('note') else {})} for k, v in f.items()}}
 

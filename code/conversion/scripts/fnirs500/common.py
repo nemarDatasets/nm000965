@@ -1,9 +1,9 @@
-"""Shared helpers for the fnirs500 lane (curation pipeline only; stdlib only).
+"""Shared helpers for the fnirs_catalog lane (curation pipeline only; stdlib only).
 
 - HTTP with per-host pacing, Retry-After / X-RateLimit handling, bounded retries, and a pod-local response cache
-  (<PATH_TO_DATA>, gzip JSON per request) that is published to Ceph as new tar files every few minutes.
+  (<PATH_TO_DATA>, gzip JSON per request) that is published to shared_storage as new tar files every few minutes.
 - fNIRS profile prefilter (harness.systematic_review.modality profile 'fnirs').
-- Append-only JSONL writers on pod-local disk, copied to Ceph by the same publisher.
+- Append-only JSONL writers on pod-local disk, copied to shared_storage by the same publisher.
 """
 import gzip
 import hashlib
@@ -20,7 +20,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = 'eegdash-fnirs500/0.1 (mailto:b.aristimunha@gmail.com)'
+UA = 'eegdash-fnirs_catalog/0.1 (mailto:b.aristimunha@gmail.com)'
 WORK = os.environ.get('WORK_LOCAL', '/work')
 CACHE = os.path.join(WORK, 'cache')
 R5 = os.environ.get('R5', '<PATH_TO_DATA>')
@@ -148,7 +148,7 @@ def jget(url, **kw):
 
 
 class Publisher:
-    """Copies pod-local outputs to Ceph every `every` seconds (new files only, atomic rename)."""
+    """Copies pod-local outputs to shared_storage every `every` seconds (new files only, atomic rename)."""
 
     def __init__(self, local_out, ceph_out, every=300):
         self.local_out, self.ceph_out, self.every = local_out, ceph_out, every
