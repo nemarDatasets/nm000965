@@ -1,3 +1,6 @@
+1.0.12	2026-12-21
+  - Replaced remaining local path templates and internal pipeline identifiers across code/ and unpacked sourcedata scripts with neutral placeholders (<PATH_TO_DATA>).
+
 1.0.11	2026-12-20
   - Unpacked sourcedata/osf_u23rb/2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip in place, removed the unscreened outer .zip, __MACOSX/.DS_Store debris, and offline sourcedata/subject_map.tsv crosswalk, scrubbed all 8 sourcedata *_scans.tsv acq_time timestamps to n/a, and scrubbed sourcedata SNIRF MeasurementDate/MeasurementTime tags to unknown.
   - Documented the exact retained and date-scrubbed sourcedata inventory in README and sourcedata/README while preserving OSF DOI 10.17605/osf.io/u23rb (Version '1') and article citation 10.1016/j.heares.2021.108256.

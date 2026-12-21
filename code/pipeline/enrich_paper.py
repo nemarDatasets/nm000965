@@ -1,9 +1,9 @@
-"""Open-access paper PDF for a dataset deposit (enrich lane, Bruno 5 Nov 2026 10:52 UTC).
+"""Open-access paper PDF for a dataset deposit (metadata curation, Bruno 5 Nov 2026 10:52 UTC).
 
 For each dataset id: the top paper link of census/paper_links.csv with confidence confirmed or probable. Its OA locations
 are read from Europe PMC (REST core: license, PMCID) and OpenAlex (oa_locations: license, version, pdf_url). A PDF is
 downloaded only when the licence of THAT location is one of CC-BY, CC-BY-SA, CC0 (redistribution allowed) or CC-BY-NC /
-CC-BY-NC-SA (recorded as non-commercial: allowed for this private, non-commercial copy). Anything else (ND, publisher
+CC-BY-NC-SA (recorded as non-commercial: allowed for this public BIDS deposit). Anything else (ND, publisher
 licence, unknown) -> no PDF, citation only. Writes <out>/<id>/decision.json and, when allowed, <doi-slug>.pdf + LICENSE.txt.
 
 usage: python -m fnirs_bids.enrich_paper --out DIR --plan plan.tsv --links paper_links.csv id [id ...]
