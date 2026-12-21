@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Audio &amp; Visual Speech. Broad vs Restricted Regions of Interest",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who were presented with connected speech in auditory-only and visual-only conditions, plus a control condition. The dataset supports comparison of broad versus restricted regions of interest for measuring cortical activation to speech. It is a BIDS-NIRS (SNIRF) conversion of the public OSF release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of 3.90625 Hz, using 16 sources, 23 detectors and 52 source-detector pairs. A connected speech signal was segmented into 12.5-s blocks and presented in auditory-only (Audio), visual-only (Video) or Control conditions. Each subject had 18 Audio, 18 Video and 10 Control blocks.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who were presented with connected speech in auditory-only and visual-only conditions, in 12.5-second blocks, plus a control condition. It was collected to compare broad and restricted regions of interest for measuring cortical activation to speech. Data are provided in BIDS-NIRS format as SNIRF files with 104 channels (760 and 850 nm), converted from the public OSF release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 3.90625 Hz with 16 sources and 23 detectors (52 source-detector pairs, wavelengths 760 and 850 nm). Each participant completed one session of 12.5-s blocks: 18 Audio, 18 Video and 10 Control. Optode positions are given in the CapTrak coordinate system.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,19 +21,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "speech perception"
+      "term": "Speech Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
     },
     {
-      "term": "auditory cortex"
-    },
-    {
-      "term": "visual speech"
+      "term": "audiovisual speech"
     },
     {
       "term": "regions of interest"
+    },
+    {
+      "term": "auditory cortex"
     }
   ],
   "related_identifiers": [
@@ -72,7 +77,7 @@
     "nirs"
   ],
   "sizes": [
-    "141 MB (11 files)"
+    "193 MB (20 files)"
   ],
   "formats": [
     ".json",
@@ -82,8 +87,7 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "527ca8fbaf7b771ad138850f9a813cc17b10eb3964f8806e5dc207d27da7d24c"
+  "source_hash": "27ed47404f5bafa448a6bfe38c8636df4ed64cb17bf398f257cbc403048e8fe4"
 }
