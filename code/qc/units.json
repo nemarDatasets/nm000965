@@ -1,7 +1,7 @@
 {
  "id": "osf_u23rb",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_u23rb/bids",
+ "tree": "<PATH_TO_DATA>",
  "n_recordings": 8,
  "n_read": 8,
  "read_errors": [],

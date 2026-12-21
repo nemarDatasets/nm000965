@@ -94,7 +94,7 @@
  "size_gb": "0.05",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 1 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/u23rb",
+ "local_path": "<PATH_TO_DATA>",
  "mirrors": "osf:aw9g3 (this row is a content copy)",
  "flags": "none",
  "notes": "content duplicate of osf:aw9g3: 8/8 recordings identical (first 64 samples)",

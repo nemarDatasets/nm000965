@@ -25,7 +25,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.17605/osf.io/u23rb",
-      "URL": "https://osf.io/u23rb"
+      "URL": "https://osf.io/u23rb",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.heares.2021.108256).",
@@ -36,5 +37,5 @@
   "EthicsApprovals": [
     "Royal Victorian Eye and Ear Hospital human ethics committee"
   ],
-  "Version": "1.0.10"
+  "Version": "1.0.11"
 }

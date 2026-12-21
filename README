@@ -26,20 +26,20 @@ Maureen J Shader, Robert Luke, Nathalie Gouailhardou, Colette M. McKay. "fNIRS A
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0. Official Creative Commons Attribution 4.0 International legal text is provided in `LICENSE`.
 - Ethics approvals recorded in dataset_description.json: Royal Victorian Eye and Ear Hospital human ethics committee.
 
 
 ## At a glance
 
-- 8 participant(s); 8 SNIRF recording(s); task(s): AudioVisualBroadVsRestricted; device (sidecar): SNIRF; sampling 3.90625 Hz (conversion is signal-identical; details in Conversion below).
+- 8 participants (`sub-01` to `sub-08`); 8 sessions (`ses-01`, 1 session per participant); 8 SNIRF recordings; 104 channels per recording (52 source-detector pairs x 2 wavelengths, 760 and 850 nm); sampling rate 3.91 Hz (`3.90625` Hz); task: `AudioVisualBroadVsRestricted` (details in Conversion below).
 
 ## Contents of this copy
 
 - Recordings converted: 8 of 8 selected (snirf files in the release); subjects: 8; total duration: 4.405 h.
 - fNIRS recording files found by the census, by format: {'snirf': 8}. Only the snirf files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'ds_store': 3, '': 1}. They stay available from the source repository.
-- Not copied from the release: the per-run scans.tsv (acquisition times), code/convert-to-bids.json, the source README (citation text) and the __MACOSX/.DS_Store entries. The release is an MNE-BIDS conversion by its authors; the same files are re-hosted in OSF project aw9g3 (fnirs_aec), which this copy does not use.
+- Top-level BIDS tree vs `sourcedata/osf_u23rb/`: per-session `*_scans.tsv` files are omitted from top-level `sub-01..sub-08/ses-01/`, and inside the unpacked upstream archive under `sourcedata/osf_u23rb/2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/` (outer `.zip` wrapper and `__MACOSX`/`.DS_Store` removed), all 8 upstream `*_scans.tsv` `acq_time` entries were scrubbed to `n/a` and all 8 upstream SNIRF `MeasurementDate`/`MeasurementTime` tags were set to `unknown` so zero participant-linked scan times remain anywhere in the repository.
 - Tasks (BIDS task labels): AudioVisualBroadVsRestricted.
 - Wavelengths (census, nm): 760; 850.
 - Signal type: channels.tsv type/units/status of 8 runs are those stated by the source BIDS channels.tsv (the SNIRF dataType is kept as exported by the authors).
@@ -53,7 +53,7 @@ Maureen J Shader, Robert Luke, Nathalie Gouailhardou, Colette M. McKay. "fNIRS A
 ## Conversion
 
 - SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-to-BIDS participant mapping table is omitted from public BIDS distribution for privacy.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 8 of 8 converted files open with mne.io.read_raw_snirf (MNE-Python).
 
@@ -71,7 +71,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Known issues
 
-- The release's code/convert-to-bids.json maps event codes as 1 = Audio, 2 = Video, 3 = Control, but every events.tsv of the release labels value 3 as Video and value 2 as Control (18 Video and 10 Control blocks per subject, 18 Audio). This copy keeps the events.tsv labels as released; the release does not say which mapping is right.
+- The upstream archive's conversion mapping (`convert-to-bids.json` inside the unpacked `sourcedata/osf_u23rb/` tree) maps event codes as 1 = Audio, 2 = Video, 3 = Control, but every events.tsv of the release labels value 3 as Video and value 2 as Control (18 Video and 10 Control blocks per subject, 18 Audio). This copy keeps the events.tsv labels as released; the release does not say which mapping is right.
 
 ## Optode positions
 
@@ -92,8 +92,16 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/osf_u23rb/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- `sourcedata/osf_u23rb/`: unpacked, privacy-screened copy of the upstream OSF `u23rb` BIDS archive (`doi:10.17605/osf.io/u23rb`, CC-BY-4.0) with the outer `.zip` and `__MACOSX`/`.DS_Store` debris removed, all 8 `*_scans.tsv` `acq_time` values scrubbed to `n/a`, and all 8 upstream SNIRF `MeasurementDate`/`MeasurementTime` fields set to `unknown` (65 total files in `sourcedata/`; see `sourcedata/README`).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.heares.2021.108256
+
+## Directory layout
+
+- `.bidsignore`, `CHANGES`, `LICENSE`, `README`, `dataset_description.json`, `participants.json`, `participants.tsv`, `task-AudioVisualBroadVsRestricted_events.json`: dataset-level BIDS metadata, official license text, participant table, and root event definitions.
+- `sub-01/ses-01/nirs/` .. `sub-08/ses-01/nirs/` (8 participants, 8 sessions, 8 SNIRF recordings): `*_task-AudioVisualBroadVsRestricted_nirs.snirf`, `*_task-AudioVisualBroadVsRestricted_nirs.json`, `*_task-AudioVisualBroadVsRestricted_channels.tsv` (104 channels/run at 3.91 Hz / 3.90625 Hz), `*_task-AudioVisualBroadVsRestricted_events.tsv`, `*_optodes.tsv`, `*_coordsystem.json`.
+- `derivatives/fnirs-montage/`: derived BIDS outputs (`README.md`, `dataset_description.json`, `montage_recordings.tsv`, `montages.tsv`, `montages/`, `sub-01/`, `sub-02/`, `sub-03/`, `sub-04/`, `sub-05/`, `sub-06/`, `sub-07/`, `sub-08/`).
+- `code/`: BIDS conversion, processing, quality-control, and verification scripts/reports (`code/README`, `code/conversion/`, `code/facts.json`, `code/pipeline/`, `code/processing/`, `code/qc/`, `code/review/`, `code/summary.json`, `code/track2/`).
+- `sourcedata/`: unpacked and date-scrubbed upstream OSF `u23rb` archive under `sourcedata/osf_u23rb/2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions/` (outer `.zip` removed, `*_scans.tsv` `acq_time` set to `n/a`, SNIRF date/time tags set to `unknown`), `MANIFEST.tsv`, `EXCLUDED.tsv`, `sourcedata/LICENCE-source.txt`, and `sourcedata/README` (65 files total).

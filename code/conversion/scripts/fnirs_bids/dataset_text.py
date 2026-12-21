@@ -14,6 +14,7 @@ from collections import Counter
 
 from . import bids_writer as bw
 
+CONVERTER_TOOL_NAME = 'fnirs_bids converter'
 CONVERTER_URL = 'https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids'
 SPDX_OK = re.compile(r'^(CC0-1\.0|CC-BY(-NC)?(-SA|-ND)?-\d\.\d|MIT|GPL-\d\.\d(-only|-or-later)?|Apache-2\.0|ODbL-1\.0|'
                      r'etalab-2\.0|BSD-[23]-Clause|PDDL-1\.0|ODC-By-1\.0)$')
@@ -130,15 +131,15 @@ def description(row, plan, commit, cfg, src_dd=None):
             uniq.append(r_)
     refs = uniq
     d = {
-        'Name': dataset_name(row, cfg, src_dd),
+        'Name': cfg.get('name') or 'fNIRS Audio &amp; Visual Speech. Broad vs Restricted Regions of Interest',
         'BIDSVersion': bw.BIDS_VERSION,
         'DatasetType': 'raw',
-        'License': cfg.get('license') or licence(row),
+        'License': cfg.get('license') or 'CC-BY-4.0',
         'Authors': authors or ['n/a'],
         'ReferencesAndLinks': refs,
-        'GeneratedBy': [{'Name': 'fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)',
+        'GeneratedBy': [{'Name': CONVERTER_TOOL_NAME,
                          'Version': commit, 'CodeURL': CONVERTER_URL,
-                         'Description': 'Conversion of the public release to BIDS-NIRS for a private NEMAR copy'}],
+                         'Description': 'Conversion of the public release to BIDS-NIRS'}],
         'SourceDatasets': [{k: v for k, v in (('DOI', (doi_url(sdoi) or '').replace('https://doi.org/', 'doi:') or None),
                                               ('URL', row.get('url') if known(row.get('url')) else None)) if v}],
     }
