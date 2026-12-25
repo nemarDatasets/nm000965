@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Audio &amp; Visual Speech. Broad vs Restricted Regions of Interest",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults who were presented with connected speech in 12.5-second blocks, either auditory-only or visual-only, alongside control blocks. It was collected to compare broad and restricted regions of interest for measuring cortical activation to auditory and visual speech. Data are provided in BIDS-NIRS format as SNIRF files with 104 channels (760 and 850 nm).",
-  "methods_description": "Continuous-wave fNIRS was recorded at 3.90625 Hz with 16 sources and 23 detectors (52 source-detector pairs, 760 and 850 nm). Each participant completed one session of 12.5-second blocks: 18 Audio, 18 Video and 10 Control. Optode positions use the CapTrak coordinate system.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults. Participants were presented with connected speech in 12.5-second blocks, in either an auditory-only or a visual-only condition, alongside control blocks. The data were collected to compare broad and restricted regions of interest for measuring cortical activation to speech. They are provided in BIDS-NIRS format as SNIRF files.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 16 sources and 23 detectors, forming 52 source-detector pairs (104 channels) sampled at 3.90625 Hz. Each participant completed one session of 12.5-s blocks: 18 audio, 18 video and 10 control blocks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,7 +21,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Near-infrared spectroscopy"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "speech perception"
@@ -33,7 +33,10 @@
       "term": "visual speech"
     },
     {
-      "term": "region of interest"
+      "term": "regions of interest"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -84,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "dbb46f5927b96ae1f506696225a497c4d40a6b95bf1c293193b0caaec1137735"
+  "source_hash": "9498a6d8c4fab7efe9600fa3783e67c74d4f3039aacfd0c6b00b37bffb3467bc"
 }
