@@ -1,5 +1,7 @@
 # fNIRS Audio &amp; Visual Speech. Broad vs Restricted Regions of Interest
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 Associated paper: Shader et al. (2021). The use of broad vs restricted regions of interest in functional near-infrared spectroscopy for measuring cortical activation to auditory-only and visual-only speech. Hearing Research. https://doi.org/10.1016/j.heares.2021.108256

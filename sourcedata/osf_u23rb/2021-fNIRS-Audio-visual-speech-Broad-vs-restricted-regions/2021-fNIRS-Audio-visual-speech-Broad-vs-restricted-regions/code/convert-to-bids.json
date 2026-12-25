@@ -1,6 +1,0 @@
-{
-    "input_datasets": "/bids_dataset",
-    "task_label": "AudioVisualBroadVsRestricted",
-    "duration": 12.5,
-    "events": "{\"1\":\"Audio\", \"2\":\"Video\", \"3\":\"Control\"}"
-}
