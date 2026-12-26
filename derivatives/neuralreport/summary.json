@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T13:30:56+00:00",
-  "dataset_id": "tree",
+  "generated_at": "2026-12-26T19:29:49+00:00",
+  "dataset_id": "nm000965",
   "dataset_title": "fNIRS Audio & Visual Speech. Broad vs Restricted Regions of Interest",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
@@ -207,7 +207,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261226T133046Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261226T192738Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -225,36 +225,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "e46a2393b37387bd",
+      "cache_root": "5c052e271b2e77bf",
       "complete": true
     },
-    "generated_at": "2026-12-26T13:30:46+00:00",
-    "invocation_id": "a154261a7dbd4a80be66fbd923f086f7",
+    "generated_at": "2026-12-26T19:27:38+00:00",
+    "invocation_id": "57ca8502d923427f93d6353639ccace0",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0003209114074707031,
-        "overview": 0.0010632425546646118,
-        "data_volume": 0.0024794936180114746,
-        "study_overview": 0.6009982526302338,
-        "sensor3d": 0.0002422332763671875,
-        "events": 0.009382247924804688,
-        "evoked": 5.558133125305176e-06,
-        "decoding": 3.3229589462280273e-06,
-        "drop_grid": 4.589557647705078e-06,
-        "encoding": 3.7401914596557617e-06,
-        "connectivity": 4.023313522338867e-06,
-        "config": 0.008434563875198364,
-        "runtime": 0.0002158135175704956
+        "verdict": 0.0002594888210296631,
+        "overview": 0.0007721632719039917,
+        "data_volume": 0.0019897669553756714,
+        "study_overview": 0.7699534595012665,
+        "sensor3d": 0.0005453228950500488,
+        "events": 0.07950326800346375,
+        "evoked": 7.018446922302246e-06,
+        "decoding": 3.382563591003418e-06,
+        "drop_grid": 8.031725883483887e-06,
+        "encoding": 5.066394805908203e-06,
+        "connectivity": 4.738569259643555e-06,
+        "config": 0.00902162492275238,
+        "runtime": 0.000291675329208374
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-26T13:30:46+00:00",
+      "recorded_at": "2026-12-26T19:27:38+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -262,19 +262,19 @@
         "cluster": "inline",
         "analysis": "77cf1e970aef43f976c35967c7c34b281ebb4adf1d9ff4cf2a113f71960fecb5"
       },
-      "total_s": 1.478878602385521,
-      "accounted_s": 1.2593149840831757,
-      "overhead_s": 0.21956361830234528,
+      "total_s": 97.63863337039948,
+      "accounted_s": 97.36628955602646,
+      "overhead_s": 0.27234381437301636,
       "phases": {
-        "events loading (Study.run)": 0.5457878559827805,
-        "events url map": 0.013012304902076721,
-        "figures build": 0.001927897334098816,
-        "verdict": 0.000646442174911499,
-        "report + figures": 0.6979404836893082
+        "events loading (Study.run)": 57.86808402836323,
+        "events url map": 30.9534765034914,
+        "figures build": 0.0022528618574142456,
+        "verdict": 0.0006343573331832886,
+        "report + figures": 8.541841804981232
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T133046Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T192738Z_validation.single.html"
   },
   "failures": []
 }
