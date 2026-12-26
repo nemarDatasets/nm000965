@@ -8,9 +8,22 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition from the released event tables.",
+    "Levels": {
+      "Audio": "Auditory-only speech",
+      "Video": "Visual-only speech",
+      "Control": "Control block"
+    }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Marker in the released event tables. See README for the upstream coding discrepancy.",
+    "Levels": {
+      "1": "Audio",
+      "2": "Control",
+      "3": "Video"
+    }
+  },
+  "sample": {
+    "Description": "Sample index of the block onset."
   }
 }

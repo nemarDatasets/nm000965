@@ -1,3 +1,8 @@
+1.0.15	2026-12-26
+  - Corrected the README inventory after archive removal. No sourcedata files or scan tables remain in this revision.
+  - Repacked all eight SNIRF recordings without acquisition dates or clock times. Preserved samples, time vectors and stimulus groups.
+  - Documented OSF file version 1, registry creators, ethics approval, NIRScout hardware and the event coding discrepancy. Updated sidecars and added NeuralReport QC.
+
 1.0.14	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Removed internal conversion provenance fields from sidecars, cleaned remaining infrastructure tokens in code/ and normalized SubjectID/DateOfBirth placeholders in unpacked sourcedata SNIRF files.

@@ -34,7 +34,7 @@ import papers_extract as PX  # noqa: E402
 JOB = os.environ.get('JOB_NAME', 'local')
 OUTC = os.environ.get('CENSUS_OUT', CENSUS)
 os.makedirs(OUTC, exist_ok=True)
-MAILTO = 'b.aristimunha@gmail.com'
+MAILTO = ''
 FNIRS_RE = re.compile(r'fnirs|f-nirs|near[- ]infrared|\bnirs\b|optical topograph|diffuse optical|hemodynamic|haemodynamic|hyperscanning', re.I)
 
 STRONG_REL = re.compile(r'issupplementto|isdescribedby|isreferencedby|iscitedby|is-supplement|issupplementedby|article_doi|osf preprint|'

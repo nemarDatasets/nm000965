@@ -1,13 +1,11 @@
 {
-  "Name": "fNIRS Audio &amp; Visual Speech. Broad vs Restricted Regions of Interest",
+  "Name": "fNIRS Audio & Visual Speech. Broad vs Restricted Regions of Interest",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Maureen J Shader",
     "Robert Luke",
-    "Nathalie Gouailhardou",
-    "Colette M. McKay"
+    "Maureen Shader"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17605/osf.io/u23rb",
@@ -35,7 +33,7 @@
     "National Health and Medical Research Council"
   ],
   "EthicsApprovals": [
-    "Royal Victorian Eye and Ear Hospital human ethics committee"
+    "This study was approved by and conducted in accordance with the ethical standards of the Royal Victorian Eye and Ear Hospital human ethics committee, and all participants provided their written informed consent prior to testing."
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }

@@ -21,7 +21,7 @@ import time
 import urllib.parse
 import urllib.request
 
-UA = 'fnirs-enrich/1.0 (mailto:bruno.aristimunha@gmail.com)'
+UA = 'fnirs-enrich/1.0 (mailto:)'
 ALLOWED = {'cc-by': ('CC-BY', 'https://creativecommons.org/licenses/by/4.0/', 'redistribution allowed'),
            'cc-by-sa': ('CC-BY-SA', 'https://creativecommons.org/licenses/by-sa/4.0/', 'redistribution allowed'),
            'cc0': ('CC0', 'https://creativecommons.org/publicdomain/zero/1.0/', 'redistribution allowed'),
@@ -97,7 +97,7 @@ def pmc_aws(pmcid):
 
 
 def openalex(doi):
-    txt, _, _ = get(f'https://api.openalex.org/works/doi:{urllib.parse.quote(doi)}?mailto=bruno.aristimunha@gmail.com')
+    txt, _, _ = get(f'https://api.openalex.org/works/doi:{urllib.parse.quote(doi)}?mailto=')
     return json.loads(txt)
 
 

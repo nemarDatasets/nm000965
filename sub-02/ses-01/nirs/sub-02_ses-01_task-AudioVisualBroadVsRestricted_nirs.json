@@ -4,14 +4,15 @@
   "NIRSChannelCount": 104,
   "NIRSSourceOptodeCount": 16,
   "NIRSDetectorOptodeCount": 23,
-  "RecordingDuration": 1930.5,
+  "RecordingDuration": 1930.496,
   "RecordingType": "continuous",
-  "Manufacturer": "SNIRF",
+  "Manufacturer": "NIRx Medical Technologies, LLC",
   "PowerLineFrequency": 50,
   "SoftwareFilters": "n/a",
   "EEGChannelCount": 0,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "NIRScout"
 }

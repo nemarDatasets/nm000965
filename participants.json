@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "Unique BIDS participant label shared by the recording and its sidecars."
   },
   "age": {
     "Description": "Age of the participant at time of testing",
