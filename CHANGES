@@ -16,7 +16,7 @@
 
 1.0.11	2026-12-20
   - Unpacked sourcedata/osf_u23rb/2021-fNIRS-Audio-visual-speech-Broad-vs-restricted-regions.zip in place, removed the unscreened outer .zip, __MACOSX/.DS_Store debris, and offline sourcedata/subject_map.tsv crosswalk, scrubbed all 8 sourcedata *_scans.tsv acq_time timestamps to n/a, and scrubbed sourcedata SNIRF MeasurementDate/MeasurementTime tags to unknown.
-  - Documented the exact retained and date-scrubbed sourcedata inventory in README and sourcedata/README while preserving OSF DOI 10.17605/osf.io/u23rb (Version '1') and article citation 10.1016/j.heares.2021.108256.
+  - Documented the exact retained and date-scrubbed sourcedata inventory in README and earlier source README (removed) while preserving OSF DOI 10.17605/osf.io/u23rb (Version '1') and article citation 10.1016/j.heares.2021.108256.
   - Wrote official CC-BY-4.0 LICENSE, removed stale unconfirmed-license text and phantom code/convert-to-bids.json reference, scrubbed workstation paths in code/ to <PATH_TO_DATA>, stated 8 subjects/8 sessions/8 recordings with 104 channels at 3.91 Hz, and normalized CHANGES tab headers.
 
 1.0.10	2026-12-02
@@ -58,7 +58,7 @@
   - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1016/j.heares.2021.108256).
 
 1.0.1	2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (1 files, 47,011,781 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - sourcedata/ added: the original release files exactly as downloaded (1 files, 47,011,781 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (earlier source README (removed)).
   - code/ added: converter snapshot b3e5c9f975, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.

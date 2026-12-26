@@ -31,3 +31,16 @@ Shader et al. (2021) report the following in the participant methods.
 ## Derivatives
 
 `derivatives/fnirs-montage/` contains optode and channel positions in template space. `derivatives/neuralreport/report.html` contains the quality report.
+
+## Acquisition Parameters
+
+Sampling frequency: 3.91 Hz.
+
+## File Organization
+
+This dataset follows the BIDS-NIRS layout:
+
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `LICENSE`, `README`, `CHANGES`: dataset-level metadata and documentation.
+- `code/`: conversion scripts.
+- `sub-*/ses-01/nirs/`: SNIRF recordings (`*_nirs.snirf`) with corresponding `*_channels.tsv`, `*_events.tsv`, `*_nirs.json`, and optode files.
+- `derivatives/neuralreport/`: automated QC report.

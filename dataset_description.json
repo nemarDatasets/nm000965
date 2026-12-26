@@ -4,8 +4,10 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
+    "Maureen J Shader",
     "Robert Luke",
-    "Maureen Shader"
+    "Nathalie Gouailhardou",
+    "Colette M. McKay"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17605/osf.io/u23rb",
