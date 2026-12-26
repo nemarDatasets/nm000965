@@ -1,25 +1,17 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "fNIRS Audio & Visual Speech. Broad vs Restricted Regions of Interest",
-  "description": "This dataset contains eight continuous-wave fNIRS recordings of adults who viewed or listened to speech in auditory-only and visual-only conditions, alongside control blocks. It was collected to compare broad and restricted regions of interest for measuring cortical activation to speech. The data are organized in BIDS-NIRS format with SNIRF files, events, channel and optode tables, and derived montage and quality-report files.",
-  "methods_description": "Recordings used a continuous-wave NIRx NIRScout with 16 sources and 23 detector positions, including short-channel detectors. The 44 standard and 8 short source-detector pairs were measured at 760 and 850 nm, giving 104 channels sampled at 3.90625 Hz. Each recording contained 18 auditory-only blocks, 18 visual-only blocks and 10 control blocks of 12.5 s each.",
+  "description": "Raw BIDS-NIRS dataset of eight continuous-wave fNIRS recordings from adults performing auditory-only and visual-only speech perception, with control blocks. The recordings were used to compare broad and restricted regions of interest for measuring cortical activation to speech. Each participant contributed one session recorded with a NIRx NIRScout, including short-channel detectors.",
+  "methods_description": "Data were recorded with a continuous-wave NIRx NIRScout system using 16 sources and 23 detector positions, including short channels. Each recording has 104 channels at 760 and 850 nm, sampled at 3.90625 Hz. Each run contains 18 auditory-only, 18 visual-only and 10 control blocks of 12.5 s each.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "authors": [
-    "Maureen J Shader",
-    "Robert Luke",
-    "Nathalie Gouailhardou",
-    "Colette M. McKay"
-  ],
   "keywords": [
     {
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "speech perception"
@@ -31,7 +23,7 @@
       "term": "visual speech"
     },
     {
-      "term": "regions of interest"
+      "term": "region of interest"
     }
   ],
   "related_identifiers": [
@@ -83,5 +75,15 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7c4eed2301c84f4ec842755f24ac040d79faae6db2c25c52758ff9387f2fc946"
+  "authors": {
+    "Maureen J Shader": {
+      "orcid": "0000-0002-4284-2738"
+    },
+    "Robert Luke": {
+      "orcid": "0000-0002-4930-8351"
+    },
+    "Nathalie Gouailhardou": {},
+    "Colette M. McKay": {}
+  },
+  "source_hash": "6b4fe020a78c7b2681fb3e7ec705a00a49f623241592102e32711190878f3448"
 }
