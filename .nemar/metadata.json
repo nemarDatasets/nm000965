@@ -6,19 +6,12 @@
   "methods_description": "Recordings used a continuous-wave NIRx NIRScout with 16 sources and 23 detector positions, including short-channel detectors. The 44 standard and 8 short source-detector pairs were measured at 760 and 850 nm, giving 104 channels sampled at 3.90625 Hz. Each recording contained 18 auditory-only blocks, 18 visual-only blocks and 10 control blocks of 12.5 s each.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "authors": {
-    "Maureen J Shader": {
-      "orcid": "0000-0002-4284-2738"
-    },
-    "Robert Luke": {
-      "orcid": "0000-0002-4930-8351"
-    },
-    "Nathalie Gouailhardou": {},
-    "Colette M. McKay": {},
-    "Maureen Shader": {
-      "orcid": "0000-0002-4284-2738"
-    }
-  },
+  "authors": [
+    "Maureen J Shader",
+    "Robert Luke",
+    "Nathalie Gouailhardou",
+    "Colette M. McKay"
+  ],
   "keywords": [
     {
       "term": "fNIRS"
