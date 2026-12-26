@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS Audio & Visual Speech. Broad vs Restricted Regions of Interest",
-  "description": "This dataset contains continuous-wave fNIRS recordings from eight adults who viewed and listened to auditory-only and visual-only speech, alongside control blocks. It was collected to compare broad and restricted regions of interest for measuring cortical activation to speech. The data are provided in BIDS-NIRS format with optode and channel positions, event tables, and a quality report.",
-  "methods_description": "Recordings used a continuous-wave NIRx NIRScout. The released files contain 16 sources and 23 detector positions in each probe. The 44 standard and 8 short-channel source-detector pairs (52 pairs) were each measured at 760 and 850 nm, giving 104 channels sampled at 3.90625 Hz. Each recording had 18 auditory-only, 18 visual-only and 10 control blocks of 12.5 seconds each.",
+  "description": "This dataset contains eight continuous-wave fNIRS recordings of adults who viewed or listened to speech in auditory-only and visual-only conditions, alongside control blocks. It was collected to compare broad and restricted regions of interest for measuring cortical activation to speech. The data are organized in BIDS-NIRS format with SNIRF files, events, channel and optode tables, and derived montage and quality-report files.",
+  "methods_description": "Recordings used a continuous-wave NIRx NIRScout with 16 sources and 23 detector positions, including short-channel detectors. The 44 standard and 8 short source-detector pairs were measured at 760 and 850 nm, giving 104 channels sampled at 3.90625 Hz. Each recording contained 18 auditory-only blocks, 18 visual-only blocks and 10 control blocks of 12.5 s each.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,8 @@
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "functional near-infrared spectroscopy"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "speech perception"
@@ -41,18 +39,6 @@
     },
     {
       "term": "regions of interest"
-    },
-    {
-      "term": "short-channel regression"
-    },
-    {
-      "term": "audiovisual speech"
-    },
-    {
-      "term": "hearing research"
-    },
-    {
-      "term": "lipreading"
     }
   ],
   "related_identifiers": [
@@ -91,7 +77,7 @@
     "nirs"
   ],
   "sizes": [
-    "193 MB (20 files)"
+    "296 MB (36 files)"
   ],
   "formats": [
     ".html",
@@ -104,5 +90,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8af2f98102351e700441cdfaa931d3498eb9fcbb6923df9f88c31ebe2dd13927"
+  "source_hash": "7c4eed2301c84f4ec842755f24ac040d79faae6db2c25c52758ff9387f2fc946"
 }
