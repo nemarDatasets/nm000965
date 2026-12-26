@@ -1,4 +1,5 @@
 1.0.15	2026-12-26
+  - Restored the converter script from the original conversion snapshot with local paths replaced by placeholders.
   - Corrected the README inventory after archive removal. No sourcedata files or scan tables remain in this revision.
   - Repacked all eight SNIRF recordings without acquisition dates or clock times. Preserved samples, time vectors and stimulus groups.
   - Documented OSF file version 1, registry creators, ethics approval, NIRScout hardware and the event coding discrepancy. Updated sidecars and added NeuralReport QC.
