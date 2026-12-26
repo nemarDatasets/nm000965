@@ -1,5 +1,5 @@
 Conversion and quality checks
 
-conversion/ contains the converter snapshot, inputs and configuration. To rerun the original conversion in a separate workspace, place the OSF version 1 ZIP in sourcedata/osf_u23rb/ there before invoking conversion/run.sh. Reapply the subsequent privacy and metadata changes described in CHANGES before sharing any output.
+conversion/ contains parts of the converter snapshot, inputs and configuration, for reference. conversion/run.sh cannot be run, because the main converter script (scripts/fnirs_bids/convert.py) is not part of this release. The later privacy and metadata changes are described in CHANGES.
 
 pipeline/ and review/ document earlier processing and checks. Their inventories refer to earlier revisions. qc/ contains the unit and channel summaries. processing/ contains optional analysis scripts.

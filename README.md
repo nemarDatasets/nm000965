@@ -10,9 +10,9 @@ Please also cite Maureen J. Shader, Robert Luke, Nathalie Gouailhardou and Colet
 
 ## Scope and privacy
 
-Nothing is retained under `sourcedata/` in this revision. The original ZIP, its extracted copy, manifests and all eight scan tables with acquisition times are excluded. The OSF link above identifies the source archive. The conversion scripts in `code/conversion/` require a separate copy of that archive.
+Nothing is retained under `sourcedata/` in this revision. The original ZIP, its extracted copy, manifests and all eight scan tables with acquisition times are excluded. The OSF link above identifies the source archive. The conversion scripts in `code/conversion/` cannot be run as they are: the main converter script, `convert.py`, is not part of this release. They are kept for reference.
 
-The eight SNIRF files retain the original samples, relative time vectors, probe geometry and stimulus groups. Repacking replaced the measurement date and clock time with `unknown` and set SubjectID to the BIDS label. Birth dates are excluded. The participant table reports age in years, sex and handedness. No filtering or resampling was applied during conversion.
+The eight SNIRF files retain the original samples, relative time vectors, probe geometry and stimulus groups. Repacking replaced the measurement date and clock time with fixed placeholders (`1985-01-01` and `00:00:00`) and set SubjectID to the BIDS label. Birth dates are excluded. The participant table reports age in years, sex and handedness. No filtering or resampling was applied during conversion.
 
 ## Acquisition
 
@@ -41,6 +41,6 @@ Sampling frequency: 3.91 Hz.
 This dataset follows the BIDS-NIRS layout:
 
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `LICENSE`, `README`, `CHANGES`: dataset-level metadata and documentation.
-- `code/`: conversion scripts.
+- `code/`: conversion scripts for reference (incomplete, see above), processing scripts and quality checks.
 - `sub-*/ses-01/nirs/`: SNIRF recordings (`*_nirs.snirf`) with corresponding `*_channels.tsv`, `*_events.tsv`, `*_nirs.json`, and optode files.
 - `derivatives/neuralreport/`: automated QC report.
