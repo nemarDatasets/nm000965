@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "fNIRS Audio &amp; Visual Speech. Broad vs Restricted Regions of Interest",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight normal-hearing adults. Participants were presented with connected speech in 12.5-second blocks, in either an auditory-only or a visual-only condition, alongside control blocks. The data were collected to compare broad and restricted regions of interest for measuring cortical activation to speech. They are provided in BIDS-NIRS format as SNIRF files.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 16 sources and 23 detectors, forming 52 source-detector pairs (104 channels) sampled at 3.90625 Hz. Each participant completed one session of 12.5-s blocks: 18 audio, 18 video and 10 control blocks.",
+  "pipeline_stage": "enriched",
+  "title": "fNIRS Audio & Visual Speech. Broad vs Restricted Regions of Interest",
+  "description": "This dataset contains continuous-wave fNIRS recordings from eight adults who viewed and listened to auditory-only and visual-only speech, alongside control blocks. It was collected to compare broad and restricted regions of interest for measuring cortical activation to speech. The data are provided in BIDS-NIRS format with optode and channel positions, event tables, and a quality report.",
+  "methods_description": "Recordings used a continuous-wave NIRx NIRScout. The released files contain 16 sources and 23 detector positions in each probe. The 44 standard and 8 short-channel source-detector pairs (52 pairs) were each measured at 760 and 850 nm, giving 104 channels sampled at 3.90625 Hz. Each recording had 18 auditory-only, 18 visual-only and 10 control blocks of 12.5 seconds each.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,11 +14,18 @@
       "orcid": "0000-0002-4930-8351"
     },
     "Nathalie Gouailhardou": {},
-    "Colette M. McKay": {}
+    "Colette M. McKay": {},
+    "Maureen Shader": {
+      "orcid": "0000-0002-4284-2738"
+    }
   },
   "keywords": [
     {
       "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "functional near-infrared spectroscopy"
@@ -36,7 +43,16 @@
       "term": "regions of interest"
     },
     {
-      "term": "SNIRF"
+      "term": "short-channel regression"
+    },
+    {
+      "term": "audiovisual speech"
+    },
+    {
+      "term": "hearing research"
+    },
+    {
+      "term": "lipreading"
     }
   ],
   "related_identifiers": [
@@ -78,6 +94,7 @@
     "193 MB (20 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -87,5 +104,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9498a6d8c4fab7efe9600fa3783e67c74d4f3039aacfd0c6b00b37bffb3467bc"
+  "source_hash": "8af2f98102351e700441cdfaa931d3498eb9fcbb6923df9f88c31ebe2dd13927"
 }
