@@ -2,16 +2,26 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Audio & Visual Speech. Broad vs Restricted Regions of Interest",
-  "description": "Raw BIDS-NIRS dataset of eight continuous-wave fNIRS recordings from adults performing auditory-only and visual-only speech perception, with control blocks. The recordings were used to compare broad and restricted regions of interest for measuring cortical activation to speech. Each participant contributed one session recorded with a NIRx NIRScout, including short-channel detectors.",
-  "methods_description": "Data were recorded with a continuous-wave NIRx NIRScout system using 16 sources and 23 detector positions, including short channels. Each recording has 104 channels at 760 and 850 nm, sampled at 3.90625 Hz. Each run contains 18 auditory-only, 18 visual-only and 10 control blocks of 12.5 s each.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from eight adults performing auditory-only and visual-only speech perception, with control blocks. It was collected to compare broad and restricted regions of interest for measuring cortical activation to speech. It is converted to BIDS-NIRS format and includes optode montage derivatives and a quality report.",
+  "methods_description": "Data were recorded with a continuous-wave NIRx NIRScout system using 16 sources and 23 detector positions, including short channels. This gave 104 channels at 760 and 850 nm, sampled at 3.90625 Hz. Each recording contained 18 auditory-only, 18 visual-only and 10 control blocks of 12.5 s each.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
+  "authors": {
+    "Maureen J Shader": {
+      "orcid": "0000-0002-4284-2738"
+    },
+    "Robert Luke": {
+      "orcid": "0000-0002-4930-8351"
+    },
+    "Nathalie Gouailhardou": {},
+    "Colette M. McKay": {}
+  },
   "keywords": [
     {
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "speech perception"
@@ -23,7 +33,7 @@
       "term": "visual speech"
     },
     {
-      "term": "region of interest"
+      "term": "regions of interest"
     }
   ],
   "related_identifiers": [
@@ -62,7 +72,7 @@
     "nirs"
   ],
   "sizes": [
-    "296 MB (36 files)"
+    "51.84 MB (9 files)"
   ],
   "formats": [
     ".html",
@@ -75,15 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "authors": {
-    "Maureen J Shader": {
-      "orcid": "0000-0002-4284-2738"
-    },
-    "Robert Luke": {
-      "orcid": "0000-0002-4930-8351"
-    },
-    "Nathalie Gouailhardou": {},
-    "Colette M. McKay": {}
-  },
-  "source_hash": "6b4fe020a78c7b2681fb3e7ec705a00a49f623241592102e32711190878f3448"
+  "source_hash": "ad0ea64b5169e70b1352308f103a654a16ffd19f013941fd80681cb6faa2cd51"
 }
