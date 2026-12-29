@@ -1,3 +1,6 @@
+1.0.17 2026-12-29
+  - Verified removal of superseded image/document files and confirmed 8/8 anonymized SNIRF recordings.
+
 1.0.16	2026-12-26
   - This history shortened; code/: neutral path in the deposit script (2026-12-28).
   - README: the SNIRF date and time fields hold fixed placeholders, not "unknown".
