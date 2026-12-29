@@ -1,4 +1,5 @@
 1.0.16	2026-12-26
+  - code/: neutral path in the deposit script (2026-12-28).
   - README: stated that the SNIRF date and time fields hold fixed placeholders, not "unknown".
   - README and code/README: stated that the conversion code cannot be run, because convert.py was removed. No recording changed.
 
