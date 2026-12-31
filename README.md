@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000965-blue)](https://doi.org/10.82901/nemar.nm000965)
+
 # fNIRS Audio & Visual Speech. Broad vs Restricted Regions of Interest
 
 This raw BIDS-NIRS dataset contains all eight fNIRS recordings from the auditory-only and visual-only speech experiment by Shader and colleagues. Each adult contributed one continuous recording in one session. The task label `AudioVisualBroadVsRestricted` follows the OSF release. Broad and restricted regions of interest refer to the paper’s analyses of the same recordings.
